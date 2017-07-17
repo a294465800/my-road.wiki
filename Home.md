@@ -1,6 +1,6 @@
 # My Road
 ## 计划
-
+[[1.未来一个月的目标]](https://github.com/a294465800/my-road/wiki/%5B%E8%AE%A1%E5%88%92%5D-%E6%9C%AA%E6%9D%A5%E4%B8%80%E4%B8%AA%E6%9C%88%E7%9A%84%E7%9B%AE%E6%A0%87-------2017-07-14---8:42)
 ## 编程
 
 [1.js中回文判断的实现](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5Djs%E5%AE%9E%E7%8E%B0%E5%9B%9E%E6%96%87%E5%88%A4%E6%96%AD------2017-07-17-15:35)
