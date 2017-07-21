@@ -1,1 +1,1 @@
-2017 &copy; SHINING
+&copy; 2017 SHINING
