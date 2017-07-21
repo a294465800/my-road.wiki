@@ -29,3 +29,5 @@
 [14.正则判断有效的美国电话号码](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E6%AD%A3%E5%88%99%E5%88%A4%E6%96%AD%E6%9C%89%E6%95%88%E7%9A%84%E7%BE%8E%E5%9B%BD%E7%94%B5%E8%AF%9D%E5%8F%B7%E7%A0%81-2017-07-21-11:18)
 
 [15.对等差分数组](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E5%AF%B9%E7%AD%89%E5%B7%AE%E5%88%86%E6%95%B0%E7%BB%84-2017-07-21-14:34)
+
+[16.收银程序员](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E6%94%B6%E9%93%B6%E7%A8%8B%E5%BA%8F%E5%91%98-2017-07-21-18:00)
