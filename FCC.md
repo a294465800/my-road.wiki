@@ -31,3 +31,5 @@
 [15.对等差分数组](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E5%AF%B9%E7%AD%89%E5%B7%AE%E5%88%86%E6%95%B0%E7%BB%84-2017-07-21-14:34)
 
 [16.收银程序员](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E6%94%B6%E9%93%B6%E7%A8%8B%E5%BA%8F%E5%91%98-2017-07-21-18:00)
+
+[17.数组货物库存管理](https://github.com/a294465800/my-road/wiki/%5B%E7%BC%96%E7%A8%8B%5D%E6%95%B0%E7%BB%84%E8%B4%A7%E7%89%A9%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86-2017-07-24-10:35)
