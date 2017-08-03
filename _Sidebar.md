@@ -2,4 +2,4 @@
 * [[计划 | Plan]]
 * [[编程 | Programming]]
     * [[FCC | FCC]]
-    * [[优达 | Udacity]]
+    * [[优达学城 | Udacity]]
