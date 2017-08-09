@@ -2,3 +2,4 @@
 2. [初识MOV（Retain项目）](https://github.com/a294465800/my-road/wiki/%E5%88%9D%E8%AF%86MOV%EF%BC%88Retain%E9%A1%B9%E7%9B%AE%EF%BC%89)
 3. [初识MOV（包含更复杂功能的catClick项目——自己写的）](https://github.com/a294465800/my-road/wiki/%E5%88%9D%E8%AF%86MOV%EF%BC%88%E5%8C%85%E5%90%AB%E6%9B%B4%E5%A4%8D%E6%9D%82%E5%8A%9F%E8%83%BD%E7%9A%84catClick%E9%A1%B9%E7%9B%AE%E2%80%94%E2%80%94%E8%87%AA%E5%B7%B1%E5%86%99%E7%9A%84%EF%BC%89-2017-08-07-23%EF%BC%9A39)
 4. [初识MOV（重构Udacity Attendance项目）](https://github.com/a294465800/my-road/wiki/%E5%88%9D%E8%AF%86MOV%EF%BC%88%E9%87%8D%E6%9E%84Udacity-Attendance%E9%A1%B9%E7%9B%AE%EF%BC%89-2017-08-09-09%EF%BC%9A48)
+5. [初识MOV（自我尝试做数据的双向绑定） 2017 08 09 18：35](https://github.com/a294465800/my-road/wiki/%E5%88%9D%E8%AF%86MOV%EF%BC%88%E8%87%AA%E6%88%91%E5%B0%9D%E8%AF%95%E5%81%9A%E6%95%B0%E6%8D%AE%E7%9A%84%E5%8F%8C%E5%90%91%E7%BB%91%E5%AE%9A%EF%BC%89-2017-08-09-18%EF%BC%9A35)
