@@ -6,4 +6,4 @@
     * [[Git | Git]]
     * [[Mine | Mine]]
     * [[LeetCode | LeetCode]]
-* [[饥人谷] | HungerValley]
+* [[饥人谷 | HungerValley]]
