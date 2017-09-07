@@ -1,5 +1,7 @@
 # 饥人谷学习经历
 --------
-## 入门 1
+## 入门
 ### 任务一
-1. [从输入 URL 到页面加载发生了什么？](https://github.com/a294465800/my-road/wiki/%E4%BB%8E%E8%BE%93%E5%85%A5-URL-%E5%88%B0%E9%A1%B5%E9%9D%A2%E5%8A%A0%E8%BD%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F-2017-09-07-10:39)
+1. [从输入 URL 到页面加载发生了什么？](https://github.com/a294465800/my-road/wiki/%E4%BB%8E%E8%BE%93%E5%85%A5-URL-%E5%88%B0%E9%A1%B5%E9%9D%A2%E5%8A%A0%E8%BD%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F-2017-09-07-10:39)    
+### 任务二
+1. [Vim命令](https://github.com/a294465800/my-road/wiki/Vim%E5%91%BD%E4%BB%A4-2017-09-07-17:41)
