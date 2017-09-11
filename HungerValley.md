@@ -10,4 +10,6 @@
 #### 任务五
 1. [HTML 表单](https://github.com/a294465800/my-road/wiki/HTML-%E8%A1%A8%E5%8D%95-2017-09-08-15:37)
 #### 任务六
-1. [CSS基础知识 & Chrome 开发者工具](https://github.com/a294465800/my-road/wiki/CSS%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86-&-Chrome-%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7--2017-09-11-09:33)     
+1. [CSS基础知识 & Chrome 开发者工具](https://github.com/a294465800/my-road/wiki/CSS%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86-&-Chrome-%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7--2017-09-11-09:33)   
+#### 任务七
+1. [CSS 选择器]()   
