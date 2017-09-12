@@ -12,4 +12,6 @@
 #### 任务六
 1. [CSS基础知识 & Chrome 开发者工具](https://github.com/a294465800/my-road/wiki/CSS%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86-&-Chrome-%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7--2017-09-11-09:33)   
 #### 任务七
-1. [CSS 选择器](https://github.com/a294465800/my-road/wiki/CSS-%E9%80%89%E6%8B%A9%E5%99%A8-2017-09-11-14:21)   
+1. [CSS 选择器](https://github.com/a294465800/my-road/wiki/CSS-%E9%80%89%E6%8B%A9%E5%99%A8-2017-09-11-14:21)  
+#### 任务八
+1. [CSS 常见样式、属性]() 
