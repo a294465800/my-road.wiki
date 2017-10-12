@@ -34,3 +34,5 @@
 1. [引用类型和对象拷贝](https://github.com/a294465800/my-road/wiki/%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B%E5%92%8C%E5%AF%B9%E8%B1%A1%E6%8B%B7%E8%B4%9D-2017-10-10-16:13)
 #### 任务五
 1. [字符串与 JSON](https://github.com/a294465800/my-road/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%8E-JSON-2017-10-11-14:32)
+#### 任务六
+1. [Math、数组、Data](https://github.com/a294465800/my-road/wiki/Math%E3%80%81%E6%95%B0%E7%BB%84%E3%80%81Data-2017-10-12-09:39)
