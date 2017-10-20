@@ -36,3 +36,5 @@
 1. [字符串与 JSON](https://github.com/a294465800/my-road/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%8E-JSON-2017-10-11-14:32)
 #### 任务六
 1. [Math、数组、Data](https://github.com/a294465800/my-road/wiki/Math%E3%80%81%E6%95%B0%E7%BB%84%E3%80%81Data-2017-10-12-09:39)
+#### 任务七
+2. [正则表达式](https://github.com/a294465800/my-road/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F-2017-10-20-11:43)
