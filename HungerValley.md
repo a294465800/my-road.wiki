@@ -42,3 +42,5 @@
 1. [DOM 操作](https://github.com/a294465800/my-road/wiki/DOM-%E6%93%8D%E4%BD%9C-2017-10-20-17:30)
 #### 任务九
 1. [事件](https://github.com/a294465800/my-road/wiki/%E4%BA%8B%E4%BB%B6-2017-10-21-16:11)
+#### 任务十一
+1. [定时器 闭包 BOM](https://github.com/a294465800/my-road/wiki/%E5%AE%9A%E6%97%B6%E5%99%A8-%E9%97%AD%E5%8C%85-BOM-2017-11-12-23:12)
