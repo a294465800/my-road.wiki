@@ -44,3 +44,5 @@
 1. [事件](https://github.com/a294465800/my-road/wiki/%E4%BA%8B%E4%BB%B6-2017-10-21-16:11)
 #### 任务十一
 1. [定时器 闭包 BOM](https://github.com/a294465800/my-road/wiki/%E5%AE%9A%E6%97%B6%E5%99%A8-%E9%97%AD%E5%8C%85-BOM-2017-11-12-23:12)
+#### 任务十二
+1. [ajax实践](https://github.com/a294465800/my-road/wiki/ajax%E5%AE%9E%E8%B7%B5-2017-11-20-22:22)
