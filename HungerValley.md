@@ -52,3 +52,5 @@
 1. [jQuery 选择器 Dom操作 样式 事件处理 动画](https://github.com/a294465800/my-road/wiki/jQuery-%E9%80%89%E6%8B%A9%E5%99%A8-Dom%E6%93%8D%E4%BD%9C-%E6%A0%B7%E5%BC%8F-%E4%BA%8B%E4%BB%B6%E5%A4%84%E7%90%86-%E5%8A%A8%E7%94%BB-2017-11-26-19:41)
 #### 任务十五
 1. [jQuery动画与ajax](https://github.com/a294465800/my-road/wiki/jQuery%E5%8A%A8%E7%94%BB%E4%B8%8Eajax-2017-12-09-15:37)
+#### 任务十六
+1. [懒加载](https://github.com/a294465800/my-road/wiki/%E6%87%92%E5%8A%A0%E8%BD%BD-2017-12-19-22:02)
