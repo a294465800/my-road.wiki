@@ -56,3 +56,7 @@
 1. [懒加载](https://github.com/a294465800/my-road/wiki/%E6%87%92%E5%8A%A0%E8%BD%BD-2017-12-19-22:02)
 #### 任务十七
 1. [轮播的实现](https://github.com/a294465800/my-road/wiki/%E8%BD%AE%E6%92%AD%E7%9A%84%E5%AE%9E%E7%8E%B0-2017-12-21-11:21)
+
+## 三、第三阶段 --- 高级
+#### 任务一
+1. [对象 原型](https://github.com/a294465800/my-road/wiki/%E5%AF%B9%E8%B1%A1-%E5%8E%9F%E5%9E%8B-2017-12-24-15:36)
