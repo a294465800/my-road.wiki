@@ -60,3 +60,5 @@
 ## 三、第三阶段 --- 高级
 #### 任务一
 1. [对象 原型](https://github.com/a294465800/my-road/wiki/%E5%AF%B9%E8%B1%A1-%E5%8E%9F%E5%9E%8B-2017-12-24-15:36)
+#### 任务二
+1. [this 原型链 继承](https://github.com/a294465800/my-road/wiki/this-%E5%8E%9F%E5%9E%8B%E9%93%BE-%E7%BB%A7%E6%89%BF-2017-12-26-14:05)
