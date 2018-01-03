@@ -67,6 +67,10 @@ define(function(require, exports, module) {
   // ... 
 })
 ```
+#### 4.应用
+1. CommonJS 适用于服务端，基于 Node，可用 Glup、 Webpack 之类的打包压缩再用于浏览器环境。
+2. AMD 用于浏览器环境，如 RequireJS
+3. CMD 用于浏览器环境， SeaJS 推广中产出
 参考： 
 
 [CommonJS 规范 | JavaScript 标准参考教程](http://javascript.ruanyifeng.com/nodejs/module.html)
