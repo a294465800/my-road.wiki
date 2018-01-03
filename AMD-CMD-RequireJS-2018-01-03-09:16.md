@@ -81,4 +81,4 @@ define(function(require, exports, module) {
 
 [CMD 规范 | GitHub](https://github.com/seajs/seajs/issues/242)
 ## 三、编程
-[预览 | GitHub]()
+[预览 | GitHub](https://a294465800.github.io/HungerValleyCode/index.html#senior)
