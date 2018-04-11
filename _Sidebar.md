@@ -6,4 +6,5 @@
     * [[Git | Git]]
     * [[Mine | Mine]]
     * [[LeetCode | LeetCode]]
+    * [[MySQL | MySQL]]
 * [[饥人谷 | HungerValley]]
